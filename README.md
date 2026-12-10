@@ -3,7 +3,7 @@
 Collection of Jupyter Notebook assignments completed for the **CS-E4850 Computer Vision** course (Aalto University).
 
 🌐 **Browse all notebooks online (GitHub Pages):**  
-https://d0evi.github.com/Computer-Vision-Assignments/
+https://D0evi.github.com/Computer-Vision-Assignments/
 
 ---
 
@@ -11,17 +11,17 @@ https://d0evi.github.com/Computer-Vision-Assignments/
 
 | Round | Topic | Interactive HTML |
 | :---: | :--- | :---: |
-| **2** | **3D Point Projection** — Projecting 3D points to pixel coordinates | [View HTML](https://d0evi.github.com/Computer-Vision-Assignments/exercise2.html) |
-| **3** | **Image Filtering & Pyramids** — Image denoising, hybrid images, and Laplacian pyramid blending | [View HTML](https://d0evi.github.com/Computer-Vision-Assignments/exercise3.html) |
-| **4** | **Harris Corner Matching** — Harris corner detection and descriptor matching | [View HTML](https://d0evi.github.com/Computer-Vision-Assignments/exercise4.html) |
-| **5** | **Robust Line Fitting** — Total least squares and RANSAC line fitting | [View HTML](https://d0evi.github.com/Computer-Vision-Assignments/exercise5.html) |
-| **6** | **Panoramic Image Stitching** — Feature-based homography estimation and panorama stitching | [View HTML](https://d0evi.github.com/Computer-Vision-Assignments/exercise6.html) |
-| **7** | **Bag of Visual Words** — Image retrieval with bags-of-words and TF-IDF weighting | [View HTML](https://d0evi.github.com/Computer-Vision-Assignments/exercise7.html) |
-| **8** | **KLT Face Tracking** — Optical flow and Kanade–Lucas–Tomasi face tracking | [View HTML](https://d0evi.github.com/Computer-Vision-Assignments/exercise8.html) |
-| **9** | **Neural Networks & Backprop** — Backpropagation and image classification with neural networks | [View HTML](https://d0evi.github.com/Computer-Vision-Assignments/exercise9.html) |
-| **10** | **Object Detection with SSD** — Single Shot MultiBox Detector (SSD) in PyTorch | [View HTML](https://d0evi.github.com/Computer-Vision-Assignments/exercise10.html) |
-| **11** | **Camera Calibration** — Direct Linear Transform and camera parameter estimation | [View HTML](https://d0evi.github.com/Computer-Vision-Assignments/exercise11.html) |
-| **12** | **Stereo & Epipolar Geometry** — Stereo vision and fundamental matrix estimation | [View HTML](https://d0evi.github.com/Computer-Vision-Assignments/exercise12.html) |
+| **2** | **3D Point Projection** — Projecting 3D points to pixel coordinates | [View HTML](https://D0evi.github.com/Computer-Vision-Assignments/exercise2.html) |
+| **3** | **Image Filtering & Pyramids** — Image denoising, hybrid images, and Laplacian pyramid blending | [View HTML](https://D0evi.github.com/Computer-Vision-Assignments/exercise3.html) |
+| **4** | **Harris Corner Matching** — Harris corner detection and descriptor matching | [View HTML](https://D0evi.github.com/Computer-Vision-Assignments/exercise4.html) |
+| **5** | **Robust Line Fitting** — Total least squares and RANSAC line fitting | [View HTML](https://D0evi.github.com/Computer-Vision-Assignments/exercise5.html) |
+| **6** | **Panoramic Image Stitching** — Feature-based homography estimation and panorama stitching | [View HTML](https://D0evi.github.com/Computer-Vision-Assignments/exercise6.html) |
+| **7** | **Bag of Visual Words** — Image retrieval with bags-of-words and TF-IDF weighting | [View HTML](https://D0evi.github.com/Computer-Vision-Assignments/exercise7.html) |
+| **8** | **KLT Face Tracking** — Optical flow and Kanade–Lucas–Tomasi face tracking | [View HTML](https://D0evi.github.com/Computer-Vision-Assignments/exercise8.html) |
+| **9** | **Neural Networks & Backprop** — Backpropagation and image classification with neural networks | [View HTML](https://D0evi.github.com/Computer-Vision-Assignments/exercise9.html) |
+| **10** | **Object Detection with SSD** — Single Shot MultiBox Detector (SSD) in PyTorch | [View HTML](https://D0evi.github.com/Computer-Vision-Assignments/exercise10.html) |
+| **11** | **Camera Calibration** — Direct Linear Transform and camera parameter estimation | [View HTML](https://D0evi.github.com/Computer-Vision-Assignments/exercise11.html) |
+| **12** | **Stereo & Epipolar Geometry** — Stereo vision and fundamental matrix estimation | [View HTML](https://D0evi.github.com/Computer-Vision-Assignments/exercise12.html) |
 
 ## Tech Stack
 

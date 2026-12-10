@@ -27,15 +27,6 @@ https://d0evi.github.io/Computer-Vision-Assignments/
 
 ---
 
-## Repository Structure
-
-```text
-docs/
-├── index.html          # Landing page for GitHub Pages
-├── .nojekyll           # Serves static HTML directly without Jekyll
-└── exercise2.html ... exercise12.html
-```
-
 ## Tech Stack
 
 - **Python** (NumPy, SciPy, Matplotlib)
